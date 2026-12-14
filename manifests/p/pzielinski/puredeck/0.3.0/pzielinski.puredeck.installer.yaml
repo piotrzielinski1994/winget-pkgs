@@ -1,0 +1,30 @@
+# Created with WinGet Releaser using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: pzielinski.puredeck
+PackageVersion: 0.3.0
+InstallerLocale: en-US
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: puredeck
+ReleaseDate: 2026-12-14
+AppsAndFeaturesEntries:
+- Publisher: pzielinski
+  DisplayVersion: 0.3.0
+  ProductCode: puredeck
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\puredeck'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/piotrzielinski1994/puredeck/releases/download/v0.3.0/puredeck_0.3.0_x64-setup.exe
+  InstallerSha256: 7F55825F9152FB1192BB8F4B3967B613D58A3947A77D82C98F32680421AD0D4F
+ManifestType: installer
+ManifestVersion: 1.28.0
